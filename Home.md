@@ -1,6 +1,6 @@
 # Welcome to the nbphysics wiki!
 
-Here's where I document most of the functionality in nphysics, from object instance variable explanations to global function definitions to structs.
+Here's where I document most of the functionality in nphysics, from object instance variable explanations to global function definitions to the structs that make the world go round.
 
 ## Objects
 
